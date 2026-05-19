@@ -1,0 +1,24 @@
+# 作業ディレクトリ（実行時にクローンされるリポジトリ群）
+/tmp/nablarch-classes/
+
+# OS固有
+.DS_Store
+Thumbs.db
+
+# エディタ
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python（補助スクリプトで使用される可能性）
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Bash
+*.log
